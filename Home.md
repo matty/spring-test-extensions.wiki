@@ -1,0 +1,1 @@
+This Wiki aims to provide insight into spring-test-extensions.
